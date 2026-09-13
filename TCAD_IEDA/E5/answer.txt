@@ -1,0 +1,15 @@
+   Maximum ID difference = 0.000105910998
+   Threshold Voltage
+----------------------------------------------
+VTH at VDS = 0.05 V = 0.5373622294441024 V
+VTH at VDS = 0.4 V = 0.5132157278525159 V
+
+Subthreshold Slope
+----------------------------------------------
+SS at VDS = 0.05 V = 0.17619073523631942 V/dec
+SS at VDS = 0.4 V = 0.44901420965521494 V/dec
+
+Subthreshold Slope in mV/dec
+----------------------------------------------
+SS at VDS = 0.05 V = 176.19073523631943 mV/dec
+SS at VDS = 0.4 V = 449.0142096552149 mV/dec

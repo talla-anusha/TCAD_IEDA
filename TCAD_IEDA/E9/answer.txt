@@ -1,0 +1,1 @@
+Breakdown voltage = 0.0568819

@@ -1,0 +1,3 @@
+The percentage change in drain current decreased as the mesh was refined, with the changes obtained as 3.88% and 2.75%. This indicates that the simulation results are becoming less sensitive to further mesh refinement. Therefore, the 0.3 nm interface-refined mesh is considered the most converged mesh, as it provides the most stable result among the three simulations.
+Curve 2 vs Default = 2.75 %
+Curve 3 vs Default = 3.88 %

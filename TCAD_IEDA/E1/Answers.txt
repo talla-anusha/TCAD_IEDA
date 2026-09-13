@@ -1,0 +1,5 @@
+The final mesh has: 
+    4896 points.
+    9548 elements.
+      12 regions.
+nVerts = 4896  nTris = 9548  nMats = 9
