@@ -1,3 +1,3 @@
-Peak Doping = 9.994e+19 cm^-3
+Peak Doping = 2.71e+19 cm^-3
 Channnel Length: 35nm
 It is the matching with the data from the mesh file.
